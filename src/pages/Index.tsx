@@ -15,9 +15,8 @@ import LandingPage from "@/components/LandingPage";
 import LoadingPage from "@/components/LoadingPage";
 import ImprovementSection from "@/components/ImprovementSection";
 
-const GEMINI_API_KEY = 'AIzaSyAmT3CIQW0CSkT4adEAnE8hLMrINrlU-F0';
-const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
-
+const GEMINI_API_KEY = 'AIzaSyAOgB5RnRk42aR2ffZqOhVs0-xubyFMKWI';
+const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
 interface Message {
   role: 'user' | 'assistant';
   content: string;
